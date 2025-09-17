@@ -1,0 +1,30 @@
+Bug Report
+
+Bug ID: 1756432
+Product: Firefox
+Component: PDF Viewer
+Version: 118.0
+Platform: Windows 10 x64
+Status: NEW
+
+Summary:
+PDF files not rendering properly in Firefox built-in viewer.
+
+Description:
+When opening certain PDF files in the built-in Firefox PDF viewer, the text overlaps and some images are missing. The same files display correctly in external viewers (Adobe Acrobat, Edge PDF viewer).
+
+Steps to Reproduce:
+1. Open Firefox 118.0 on Windows 10.
+2. Navigate to any website hosting a sample PDF file.
+3. Open the PDF in the built-in viewer.
+
+Expected Result:
+The PDF should display text and images correctly, identical to external PDF viewers.
+
+Actual Result:
+Text is overlapping and some images are missing or cut off.
+
+Additional Information:
+- Tested on multiple Windows 10 systems.
+- Issue seems to affect large PDFs (>10MB).
+- Attachments: Screenshot of rendering issue.
